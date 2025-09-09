@@ -1,0 +1,310 @@
+body{
+    background-image: linear-gradient(to bottom, rgba(14, 18, 32, 0.5)),
+    url(/Assets/images/bg.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-sizing: border-box;
+    overflow-x: hidden;
+}
+
+header {
+  position: fixed;      
+  top: 0;
+  left: 0;
+  width: 100%;          
+  height: 80px;         
+  background: rgba(14, 18, 32, 0.6); 
+  backdrop-filter: blur(8px);        
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 40px;
+  z-index: 1000;        
+  box-shadow: 0px 2px 10px rgba(0, 0, 0, 0.6);
+}
+h1{
+    font-size: 40px;
+    color: rgb(199, 230, 248);
+    position: relative; top: 0px; left: 60px;
+    z-index: 10;
+}
+
+h2, .Bem-vindo{
+
+    color: rgb(199, 230, 248);
+    position: relative; top: 80px; left: 55px;
+    font-size: 60px;
+    z-index: 1;
+
+}
+p{
+    color: rgb(199, 230, 248);
+    font-size: 24px;
+    
+}
+
+.titulo-fixo{
+    
+    position: fixed;
+    top: 20px;      
+    right: 30px;    
+    margin: 0;
+}
+.Bem-vindo{
+    z-index: 1;
+    position: relative;
+    top: 150px;
+    left: 40%;
+    
+}
+.botao-home{
+
+    color: rgb(199, 230, 248);
+    position: fixed;
+    top: 35px;
+    right: 220px;
+    margin: 0;
+    z-index: 10;
+}
+.botao-contact{
+    color: rgb(199, 230, 248);
+    position: fixed;
+    top: 35px;
+    right: 130px;
+    margin: 0;
+    z-index: 10;
+}
+.image-row, img{
+    
+    justify-content: space-around;
+    flex-wrap: wrap;
+    border-radius: 17px;
+    width: 700px;
+    height: auto;  
+    
+}
+.imagelogo, .image1, .image2, .image3, p{
+
+    text-align: center;
+    border-radius: 16px;
+    
+
+}
+
+
+.image1 img{
+    position: relative;top: 250px;left: 200px;
+    box-shadow: 0px 0px 20px rgba(83, 221, 255, 0.7);
+    
+}
+.image2 img{
+    position: relative;top: 250px;left: 200px;
+    box-shadow: 0px 0px 20px rgba(83, 221, 255, 0.7);
+
+}
+.image3 img{
+    position: relative; top: 450px; left: 27.5%;
+    width: 1500px;
+    height: auto;
+    box-shadow: 0px 0px 20px rgba(83, 221, 255, 0.7);
+
+}
+.imagelogo img{
+    position: relative; top: 50px; left: -40%;
+    width: 1500px;
+    height: auto;
+    box-shadow: 0px 3px 20px rgba(83, 221, 255, 0.7);
+}
+.imagetextlow1{
+    position: relative; top: 250px; left: 200px;
+}
+.imagetextlow2{
+    position: relative;top: 250px; left: 200px;
+}
+.imagetextlow3{
+    position: relative; top: 450px; left: 85%;
+}
+
+.container{
+    width: 100%;
+    border: 1px;
+}
+.container img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+.texto-brilhante, .botao-contact, .botao-home {
+  color:rgb(200, 255, 255);
+  
+  animation: brilho 0.75s infinite alternate;
+}
+.texto-brilhante, .paragrafos, .container, .assetsarea, .Bem-vindo, .direitostext {
+  color:rgb(200, 255, 255);
+  
+  animation: brilho2 0.95s infinite alternate;
+}
+.explicacao{
+    position: relative; top: -2530px; left: 1000px;
+    text-align: left;
+    
+}
+.explicacao2{
+    position: relative; top: -2450px;left: 1000px;
+    text-align: left;
+}
+
+@keyframes brilho {
+  0% {
+    text-shadow:
+      0 0 5px rgb(137, 231, 255),
+      0 0 10px rgb(137, 231, 255);
+      
+      
+  }
+  100% {
+    text-shadow:
+      0 0 7px rgb(83, 221, 255),
+      0 0 12px rgb(83, 221, 255);
+      
+      
+  }
+}
+iframe{
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}
+@keyframes brilho2 {
+  0% {
+    text-shadow:
+      0 0 1px rgb(137, 231, 255),
+      0 0 5px rgb(137, 231, 255);
+      
+      
+  }
+  100% {
+    text-shadow:
+      0 0 2px rgb(83, 221, 255),
+      0 0 7px rgb(83, 221, 255);
+      
+      
+  }
+}
+iframe{
+    max-width: 100%;
+    display: block;
+    margin: auto;
+}
+.assetsarea{
+    position: relative;top: 0px; left: 38%;
+}
+.galeriade-assets {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr); 
+    gap: 40px; 
+    max-width: 1200px;
+    margin: 50px auto; 
+    padding: 20px;
+}
+
+.card {
+    background: rgba(16, 32, 66, 0.15); 
+    border-radius: 22px;
+    box-shadow: 0px 8px 25px rgb(83, 221, 255); 
+    text-align: center;
+    padding: 15px;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0px 12px 35px rgb(88, 222, 255);
+}
+
+.card img {
+    width: 100%;
+    max-width: 280px;
+    border-radius: 17px;
+    margin-bottom: 17px;
+}
+
+.card p {
+    font-size: 20px;
+    font-family: "Londrina Solid", sans-serif;
+    color: rgb(200, 255, 255);
+    text-shadow: 0 0 5px rgba(83, 221, 255, 0.8);
+}
+
+iframe {
+    width: 80%;
+    height: 450px;
+    display: block;
+    margin: 20px auto;
+    border-radius: 10px;
+    box-shadow: 0px 5px 25px rgb(88, 222, 255);
+}
+#contato {
+    max-width: 600px;
+    margin: 80px auto;
+    padding: 20px;
+    background-color: #0c162c;
+    border-radius: 10px;
+    box-shadow: 0px 5px 25px rgb(88, 222, 255);
+}
+.formulario {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    margin-bottom: 15px;
+    
+}
+input[type="text"],
+input[type="email"],
+textarea {
+    border-radius: 8px;
+    box-sizing: border-box;
+    padding: 12px;
+    width: 100%;
+    resize: vertical;
+    max-height: 200px;
+    overflow-y: auto;
+    font-size: 1em;
+    font-family: inherit;
+    background-color: #021e3b;
+    color: rgb(137, 231, 255);
+    border: none;
+}
+textarea {
+    resize: vertical;
+}
+button[type="submit"] {
+    padding: 12px 25px;
+    font-size: 1em;
+    background-color: #114f81;
+    color: rgb(88, 222, 255);
+    border: none;
+    border-radius: 18px;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    display: block;
+    margin: 0 auto;
+}
+.textcontato{
+    position: relative;top: -30px; left: 100px;
+}
+.textvideo{
+    position: relative;top: 0px;left: 10%;
+}
+.botao-drive {
+    display: inline-block;
+    padding: 12px 24px;
+    background-color: #114f81;
+    color: rgb(88, 222, 255);
+    text-decoration: none;
+    border-radius: 10px;
+    font-family: "Londrina Solid", sans-serif;
+    
+    
+}
+
